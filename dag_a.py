@@ -6,8 +6,7 @@ with DAG(
     dag_id="dag_a",
     start_date=datetime(2026, 1, 1),
     schedule=None,
-    catchup=False,
-    tags=["test"],
+    catchup=False
 ) as dag:
 
     task_start = EmptyOperator(
