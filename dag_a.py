@@ -12,4 +12,5 @@ with DAG(
     task_start = EmptyOperator(task_id = 'start')
     task_processing = EmptyOperator(task_id = 'processing')
     task_end = EmptyOperator(task_id = 'end')
-    
+
+    task_start >> task_processing >> task_end
